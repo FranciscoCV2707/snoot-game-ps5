@@ -13,7 +13,7 @@ Hecho por **Pako Tako** · Adaptado directamente desde el código fuente origina
 
 [Capturas](#capturas) · [Instalación](#instalación) · [Controles](#controles) · [Compilar](#compilar-desde-el-código)
 
-[Descargar el paquete homebrew](https://github.com/FranciscoCV2707/snoot-game-ps5/releases/latest)
+[Descargar el paquete homebrew](https://github.com/FranciscoCV2707/snoot-game-ps5/releases)
 
 </div>
 
@@ -57,7 +57,7 @@ Una adaptación nativa de **Snoot Game** para PlayStation 5. El juego se compila
 
 ## Instalación
 
-Descarga `SnootGame-PS5-homebrew.zip` de la sección **[Releases](https://github.com/FranciscoCV2707/snoot-game-ps5/releases/latest)** y extráelo. Necesitas una PS5 con firmware vulnerable y el cargador `elfldr` (puerto 9021).
+Descarga `SnootGame-PS5-homebrew-v0.1.0.zip` de la sección **[Releases](https://github.com/FranciscoCV2707/snoot-game-ps5/releases)** y extráelo. Necesitas una PS5 con firmware vulnerable y el cargador `elfldr` (puerto 9021).
 
 1. Copia la carpeta `data/snoot` del paquete a `/data/snoot/` de la PS5 por FTP.
 2. Abre el juego de una de estas formas:
