@@ -1,0 +1,102 @@
+#include "ui_text.h"
+
+/* Snoot Game: los textos de la interfaz de snoot-ps1 v1.0, tal cual. */
+const char *const game_text[T_COUNT] = {
+	[T_TITLE_START] = "Comenzar",
+	[T_TITLE_CONTINUE] = "Continuar",
+	[T_TITLE_EXTRAS] = "Capítulos extra",
+	[T_TITLE_GALLERY] = "Galería",
+	[T_TITLE_OPTIONS] = "Opciones",
+	[T_PAUSE] = "Pausa",
+	[T_PAUSE_RESUME] = "Seguir",
+	[T_PAUSE_SKIP] = "Saltar texto leído",
+	[T_PAUSE_SAVE] = "Guardar",
+	[T_PAUSE_LOAD] = "Cargar",
+	[T_PAUSE_OPTIONS] = "Opciones",
+	[T_PAUSE_QUIT] = "Salir al título",
+	[T_NO_CARD] = "No hay memory card en la ranura 1.",
+	[T_CARD_FULL] = "La memory card está llena\n(se necesita 1 bloque libre).",
+	[T_CARD_WRITE_FAILED] = "No se pudo escribir en la memory card.",
+	[T_NO_SAVES] = "No hay partidas guardadas.",
+	[T_EXTRAS_LOCKED] = "Termina una ruta para desbloquear\nlos capítulos extra.",
+	[T_CONFIRM_QUIT] = "¿Salir? Lo no guardado se perderá.",
+	[T_CONFIRM_OVERWRITE] = "¿Sobrescribir esta ranura?",
+	[T_YES] = "Sí",
+	[T_NO] = "No",
+#if VN_HD_TEXT
+	[T_CONFIRM_LOAD] = "¿Cargar esta partida? Lo no guardado se perderá.",
+	[T_CONFIRM_DELETE] = "¿Borrar la partida %02d?",
+	[T_DELETED] = "Partida borrada.",
+	/* Pestañas de la galería en el español del original (tl/es/screens.rpy:47-56
+	 * y :170-171: Animations→Animado, Lewd→Lascivo, Fullbody→Cuerpo,
+	 * Backgrounds→Fondos, Return→Volver; CG no se traduce). */
+	[T_GALLERY_TAB_CG] = "CG",
+	[T_GALLERY_TAB_ANIM] = "Animado",
+	[T_GALLERY_TAB_LEWD] = "Lascivo",
+	[T_GALLERY_TAB_FULL] = "Cuerpo",
+	[T_GALLERY_TAB_BG] = "Fondos",
+	[T_GALLERY_TAB_RETURN] = "Volver",
+	/* Ayuda del mando en el español del original (tl/es/screens.rpy:382-383,
+	 * :398-399, :422-423 y :494-495; el resto sigue su estilo). */
+	[T_HELP_TITLE] = "Ayuda",
+	[T_HELP_ADVANCE] = "Avanza el diálogo y activa la interfaz.",
+	[T_HELP_NAVIGATE] = "Navega por la interfaz.",
+	[T_HELP_PAUSE] = "Accede al menú del juego.",
+	[T_HELP_SKIP] = "Activa el salto de diálogo.",
+	[T_HELP_BACK] = "Vuelve atrás.",
+	[T_HELP_DELETE] = "Borra la ranura seleccionada.",
+	[T_HELP_PAGE] = "Cambia de página.",
+	[T_SKIP_TEXT] = "Saltando",
+	/* Estilo del menú Epílogo en el español del original (tl/es/screens.rpy:929-933). */
+	[T_STYLE_MENU] = "Estilo del menú",
+	[T_STYLE_ORIGINAL] = "Original",
+	[T_STYLE_EPILOGUE] = "Epílogo",
+	/* Historial en el español del original: navigation History (tl/es
+	 * screens.rpy:150, game/screens.rpy:343) e historial vacío (tl/es
+	 * screens.rpy:362, game/screens.rpy:1122). */
+	[T_HISTORY_TITLE] = "Historia",
+	[T_HISTORY_EMPTY] = "La historia del diálogo está vacía.",
+#endif
+	[T_SAVING] = "Guardando...\nNo retires la memory card.",
+	[T_SAVING_PROGRESS] = "Guardando progreso...",
+	[T_SAVING_OPTIONS] = "Guardando opciones...",
+	[T_SAVED] = "Partida guardada.",
+	[T_SAVE_TITLE] = "Guardar partida",
+	[T_LOAD_TITLE] = "Cargar partida",
+	[T_SLOT_FORMAT] = "Ranura %d   %s   %02d:%02d%s",
+	[T_SLOT_EMPTY_FORMAT] = "Ranura %d   - vacía -",
+	[T_SLOTS_HELP] = "X elegir   O volver",
+	[T_OPTIONS] = "Opciones",
+	[T_MUSIC] = "Música",
+	[T_SFX] = "Efectos",
+	[T_BACK] = "Volver",
+	[T_OPTIONS_HELP] = "Izquierda/derecha cambia el volumen",
+	[T_CIRCLE_BACK] = "O volver",
+	[T_CROSS_CONTINUE] = "X continuar",
+	[T_EXTRAS_TITLE] = "Capítulos extra",
+	[T_KB_TITLE] = "¿Qué escribirás?",
+	[T_KB_SHIFT] = "Mayús",
+	[T_KB_SPACE] = "Espacio",
+	[T_KB_ERASE] = "Borrar",
+	[T_KB_DONE] = "Listo",
+	[T_KB_SHIFT_ON] = "MAYÚS",
+	[T_KB_HELP] = "X: tecla   O: borrar   L1: mayúsculas   START: listo",
+	[T_KB_SAMPLE] = "Gracias por todo, Fang",
+	[T_SCROLL_TITLE] = "Mensajes de Fang",
+	[T_PRESS_CROSS] = "Presiona X para continuar",
+	[T_SCROLL_HELP] = "Arriba/abajo: desplazar el chat   R1: rápido",
+	[T_SKIPPING] = ">> Saltando",
+	[T_BOOT_TITLE] = "Snoot Game",
+	[T_BOOT_AUTHOR] = "por Cavemanon",
+#if defined(__PSL1GHT__)
+	[T_BOOT_PORT] = "Port de PS3 hecho por Pako Tako",
+#elif defined(VN_VITA_NATIVE_MENU)
+	[T_BOOT_PORT] = "Port de Vita hecho por Pako Tako",
+#elif defined(VN_PS2_NATIVE_MENU)
+	[T_BOOT_PORT] = "Port de PS2 hecho por Pako Tako",
+#elif defined(VN_PSP_NATIVE_MENU)
+	[T_BOOT_PORT] = "Port de PSP hecho por Pako Tako",
+#else
+	[T_BOOT_PORT] = "Port de PS1 hecho por Pako Tako",
+#endif
+};
